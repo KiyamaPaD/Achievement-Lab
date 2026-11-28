@@ -15,13 +15,13 @@ python tools/achievement_status.py
 Expected output with the current tracker:
 
 ```text
-GitHub Achievements: 3/7 unlocked
+GitHub Achievements: 4/7 unlocked
 Pending: 0
-Not yet earned or attempted: 4
+Not yet earned or attempted: 3
   ✓ Pull Shark
   ✓ Quickdraw
   ✓ YOLO
-  · Pair Extraordinaire
+  ✓ Pair Extraordinaire
   · Galaxy Brain
   · Starstruck
   · Public Sponsor
