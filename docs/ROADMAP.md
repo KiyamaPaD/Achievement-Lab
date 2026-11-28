@@ -2,14 +2,14 @@
 
 > Statusurile sunt actualizate **manual**. Pull Shark și Quickdraw au fost confirmate de proprietar pe **16.11.2026**, iar YOLO pe **19.11.2026**. Acestea nu sunt verificate automat prin GitHub API.
 
-## 🏆 Colecția: 3 / 7 deblocate
+## 🏆 Colecția: 4 / 7 deblocate
 
 | Achievement | Status | Dovadă / observații |
 | :--- | :--- | :--- |
 | 🦈 **Pull Shark** | ✅ Obținut | Confirmat de proprietar |
 | ⚡ **Quickdraw** | ✅ Obținut | Confirmat de proprietar |
 | 🚀 **YOLO** | ✅ **Obținut** | Confirmat de proprietar pe **19.11.2026**. [PR #3](https://github.com/KiyamaPaD/Achievement-Lab/pull/3) și [PR #7](https://github.com/KiyamaPaD/Achievement-Lab/pull/7) au fost merged fără review; nu se poate atribui sigur badge-ul unuia dintre ele |
-| 🤝 **Pair Extraordinaire** | ⬜ **Test tehnic efectuat — badge neconfirmat** | [PR #5 merged](https://github.com/KiyamaPaD/Achievement-Lab/pull/5), CI verde; [commit cu trailer Co-authored-by](https://github.com/KiyamaPaD/Achievement-Lab/commit/ca0dfccbbd901f10e6f71f526b0c4644bf00532a) pentru contul secundar `Nuclear-BomB10`. Sunt două conturi ale aceleiași persoane, nu colaborare cu o altă persoană; acordarea badge-ului este neconfirmată |
+| 🤝 **Pair Extraordinaire** | ✅ **Obținut** | Confirmat de proprietar pe **28.11.2026**. [PR #5 merged](https://github.com/KiyamaPaD/Achievement-Lab/pull/5) conține [commit cu `Co-authored-by`](https://github.com/KiyamaPaD/Achievement-Lab/commit/ca0dfccbbd901f10e6f71f526b0c4644bf00532a); nu putem atribui cu certitudine acordarea badge-ului unui singur commit. Cele două conturi utilizate aparțin aceleiași persoane |
 | 🧠 **Galaxy Brain** | ⬜ În așteptare | Răspuns acceptat 1: — / 2: — |
 | ⭐ **Starstruck** | ⬜ În așteptare | Repository public: — |
 | 💜 **Public Sponsor** | ⬜ Opțional (plătit) | — |
@@ -19,7 +19,7 @@
 | Achievement | Default | Bronze | Silver | Gold | Cel mai mare nivel confirmat |
 | :--- | ---: | ---: | ---: | ---: | :--- |
 | Pull Shark (PR-uri merged) | 2 | 16 | 128 | 1.024 | 🥉 Bronze (x2) ✅ — confirmat de proprietar pe 21.11.2026; pragul de 16 PR-uri merged atins |
-| Pair Extraordinaire (PR-uri co-authored) | 1 | 10 | 24 | 48 | — |
+| Pair Extraordinaire (PR-uri co-authored) | 1 | 10 | 24 | 48 | Default ✅ — confirmat de proprietar pe 28.11.2026 |
 | Galaxy Brain (răspunsuri acceptate) | 2 | 8 | 16 | 32 | — |
 | Starstruck (stele) | 16 | 128 | 512 | 4.096 | — |
 
@@ -41,7 +41,7 @@
 - [x] Am creat [PR #5](https://github.com/KiyamaPaD/Achievement-Lab/pull/5) cu îmbunătățirea Python și teste automate.
 - [x] Am testat tehnic atribuirea a două conturi prin commit cu `Co-authored-by` (principal + secundar, aparținând aceleiași persoane).
 - [x] Am inclus commitul în PR și am făcut merge; CI a trecut.
-- [ ] Confirm dacă GitHub a acordat **Pair Extraordinaire** pe profil; experimentul nu garantează eligibilitatea.
+- [x] Proprietarul a confirmat **Pair Extraordinaire** pe profil pe **28.11.2026**; PR-ul experimentului este documentat.
 - [ ] Pentru o colaborare cu două persoane diferite, contribui efectiv împreună cu un coleg.
 
 ### Pasul 3: Galaxy Brain 🧠
@@ -64,11 +64,11 @@
 
 ## 🎖 Profile Highlights (separate de Achievements)
 
-Aceste badge-uri apar în zona de profil, dar **nu intră în totalul 3/7**.
+Aceste distincții sunt separate de cele șapte Achievements și **nu intră în totalul 4/7**.
 
 | Profile Highlight | Status | Pașii rămași |
 | :--- | :--- | :--- |
-| 🎓 **PRO prin GitHub Education** | ⏳ **PENDING REVIEW** — aplicația de elev trimisă pe 21.11.2026 | Așteaptă verificarea oficială și activarea beneficiilor; nu este încă acordat |
+| 🎓 **GitHub PRO (Education)** | ✅ **Obținut** — badge-ul PRO confirmat de proprietar pe **28.11.2026** | Cererea Education a fost trimisă pe 21.11.2026; nu se afirmă separat obținerea unei alte insigne „Verified” |
 | 🧑‍💻 **Developer Program Member** | ✅ **Obținut** — confirmat de proprietar pe 21.11.2026 | Înregistrare GitHub Developer Program; integrare reală în [Achievement-Lab](https://github.com/KiyamaPaD/Achievement-Lab/blob/main/tools/github_public_metrics.py). Este un Profile Highlight, separat de scorul 3/7 |
 
 ## 🔐 Setări
@@ -86,7 +86,8 @@ Aceste badge-uri apar în zona de profil, dar **nu intră în totalul 3/7**.
 | 2026-11-16 | Catalog extins | 7 disponibile, 2 istorice, 2 dezactivate |
 | 2026-11-16 | Test eligibilitate YOLO | [PR #3](https://github.com/KiyamaPaD/Achievement-Lab/pull/3) | Merge fără review făcut din contul KiyamaPaD; de verificat dacă badge-ul a apărut |
 | 2026-11-17 | A doua încercare YOLO în repo public | [PR #7](https://github.com/KiyamaPaD/Achievement-Lab/pull/7) | PR creat și merged manual, zero review-uri; contribuția de probă `test-text` a fost înlocuită ulterior cu instrucțiuni utile |
-| 2026-11-21 | Pair Extraordinaire — experiment tehnic | [PR #5 merged](https://github.com/KiyamaPaD/Achievement-Lab/pull/5), commit cu `Co-authored-by`, CI verde; ambele conturi aparțin aceleiași persoane; badge neconfirmat |
+| 2026-11-21 | Pair Extraordinaire — experiment tehnic | [PR #5 merged](https://github.com/KiyamaPaD/Achievement-Lab/pull/5), commit cu `Co-authored-by`, CI verde; confirmarea badge-ului a venit pe 28.11.2026 |
+| 2026-11-28 | Pair Extraordinaire 🤝 + GitHub PRO 🎓 ✅ | Ambele confirmate de proprietar; colecția ajunge la 4/7 Achievements, cu PRO separat |
 | 2026-11-21 | Pull Shark Bronze 🥉 ✅ | Nivelul Bronze confirmat de proprietar; Pair Extraordinaire și GitHub PRO rămân neconfirmate |
 | 2026-11-21 | GitHub Developer Program Member ✅ | Confirmat de proprietar ca obținut; Profile Highlight, separat de Achievements |
 | 2026-11-21 | GitHub Education | Cerere trimisă, **PENDING REVIEW**; badge PRO neconfirmat |
